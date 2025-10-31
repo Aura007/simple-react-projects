@@ -1,0 +1,35 @@
+.wrapper{
+    display: flex;
+    width: 100vw;
+    height:100vh;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.Accordian{
+    width:500px;
+}
+
+.item{
+    background-color: brown;
+    margin-bottom: 50px;
+    padding: 10px 20px;
+
+
+
+}
+
+.title{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    color:white;
+    cursor:pointer;
+}
+
+.content{
+    color:white;
+    height:auto;
+}
