@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
 const Color = () => {
   const [typeOfColor, setTypeOfColor] = useState('hex');
@@ -27,7 +27,6 @@ const Color = () => {
     setColor(`rgb(${r},${g},${b})`);
   }
 
-  // Handler to generate color based on currently selected type
   const generateColor = () => {
     if (typeOfColor === 'hex') {
       getHexColor();
@@ -35,6 +34,11 @@ const Color = () => {
       getRGBColor();
     }
   };
+
+  useEffect(()=>{
+    if(typeOfColor ==='hex') getHexColor();
+    else getRGBColor();
+  },[typeOfColor])
 
   return (
     <div
